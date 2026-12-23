@@ -40,6 +40,8 @@ The artwork below is vector-based and rendered at **3840 × 2160 (4K)**. It is p
 
 **Android** — Install over the public ISAIHUB Dev 2.0.0 build to keep its data. Android 9 and later use the new release key through signing key rotation. Android 8 uses the 2.0.0 key. The app keeps the Android identifier `com.isaihub.dev` for continuity. Version 1.9.3 stays separate. If you still have it, export settings and listening history before removing it. Use **Settings → Import data** to load a saved backup.
 
+**Upgrading Windows from 1.9.3?** Keep your existing installation and back up the ISAIHUB profile before changing versions. Windows 2.0.1 can open with default appearance settings and hide older Song Studio presets. If those settings matter, wait for the next Windows release. If you already upgraded, keep your existing profile for recovery.
+
 **Windows** — Choose one installer and keep the same type when updating. Back up important files first. The app and installers carry timestamped, self-signed ISAIHUB Project signatures. Windows may show an unknown publisher or SmartScreen warning. Keep security protections enabled. The release notes include the certificate fingerprints.
 
 | Platform | Direct download |
