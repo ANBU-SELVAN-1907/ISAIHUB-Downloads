@@ -2,7 +2,7 @@
 
 <img src="assets/isaihub-overview-4k.svg" alt="ISAIHUB 4K product artwork: music playback and Song Studio" width="100%" />
 
-# ISAIHUB
+# ISAIHUB 2.0.0
 
 ### Music, shaped around the way you listen
 
@@ -10,7 +10,9 @@
 
 Created and published by **ANBU SELVAN**.
 
-[Android APK](https://github.com/ANBU-SELVAN-1907/ISAIHUB-Downloads/releases/latest/download/ISAIHUB-1.9.3.apk) · [Windows EXE](https://github.com/ANBU-SELVAN-1907/ISAIHUB-Downloads/releases/latest/download/ISAIHUB.Setup.1.9.3.exe) · [Windows MSI](https://github.com/ANBU-SELVAN-1907/ISAIHUB-Downloads/releases/latest/download/ISAIHUB.1.9.3.msi) · [All releases](https://github.com/ANBU-SELVAN-1907/ISAIHUB-Downloads/releases)
+**Public test build** · Android installs separately from 1.9.3 · Windows installers are unsigned
+
+[Android development APK](https://github.com/ANBU-SELVAN-1907/ISAIHUB-Downloads/releases/download/v2.0.0/ISAIHUB-Dev-2.0.0.apk) · [Windows EXE](https://github.com/ANBU-SELVAN-1907/ISAIHUB-Downloads/releases/download/v2.0.0/ISAIHUB.Setup.2.0.0.exe) · [Windows MSI](https://github.com/ANBU-SELVAN-1907/ISAIHUB-Downloads/releases/download/v2.0.0/ISAIHUB.2.0.0.msi) · [Release notes](https://github.com/ANBU-SELVAN-1907/ISAIHUB-Downloads/releases/latest)
 
 </div>
 
@@ -34,25 +36,27 @@ The artwork below is vector-based and rendered at **3840 × 2160 (4K)**. It is p
 
 [Download the 4K overview artwork](assets/isaihub-overview-4k.svg) · [Download the 4K Song Studio artwork](assets/isaihub-song-studio-4k.svg)
 
-## Download ISAIHUB
+## Download ISAIHUB 2.0.0
 
-| Platform | Download | How to install |
-| --- | --- | --- |
-| Android phone or tablet | [ISAIHUB APK](https://github.com/ANBU-SELVAN-1907/ISAIHUB-Downloads/releases/latest/download/ISAIHUB-1.9.3.apk) | Download, open the APK, and allow installation when Android prompts. |
-| Windows PC or laptop | [EXE setup](https://github.com/ANBU-SELVAN-1907/ISAIHUB-Downloads/releases/latest/download/ISAIHUB.Setup.1.9.3.exe) | Run setup and follow the installer. |
-| Windows PC or laptop | [MSI installer](https://github.com/ANBU-SELVAN-1907/ISAIHUB-Downloads/releases/latest/download/ISAIHUB.1.9.3.msi) | Open the MSI and follow the installer. |
+**Android users can keep version 1.9.3 installed.** This debug-signed development APK installs separately as `com.isaihub.dev` and starts with its own library. Use it for testing and avoid sensitive accounts or data. It cannot update the 1.9.3 app in place.
 
-[Verify release checksums](https://github.com/ANBU-SELVAN-1907/ISAIHUB-Downloads/releases/latest/download/SHA256SUMS.txt) · [Browse every release](https://github.com/ANBU-SELVAN-1907/ISAIHUB-Downloads/releases)
+**Windows users should choose one installer.** Both packages are unsigned and Windows may show a publisher warning. Back up your settings and use the same installer type as before.
 
-### Android installation and upgrade
+| Platform | Direct download |
+| --- | --- |
+| Android 8 or later | [Universal APK · development build](https://github.com/ANBU-SELVAN-1907/ISAIHUB-Downloads/releases/download/v2.0.0/ISAIHUB-Dev-2.0.0.apk) |
+| Windows x64 | [EXE setup](https://github.com/ANBU-SELVAN-1907/ISAIHUB-Downloads/releases/download/v2.0.0/ISAIHUB.Setup.2.0.0.exe) |
+| Windows x64 | [MSI installer](https://github.com/ANBU-SELVAN-1907/ISAIHUB-Downloads/releases/download/v2.0.0/ISAIHUB.2.0.0.msi) |
 
-ISAIHUB 1.9.3 uses Android application ID com.isaihub.music. Builds with a different application ID are treated as a separate app by Android. If upgrading from one of those builds, export your library/settings backup first, uninstall the old app, install this APK, then restore your backup.
+[SHA-256 checksums](https://github.com/ANBU-SELVAN-1907/ISAIHUB-Downloads/releases/download/v2.0.0/SHA256SUMS.txt)
 
-Android may ask you to allow installation from the browser or file manager used to open the APK. The APK is intended for Android 8.0 (API 26) and later.
+### What's new
 
-### Windows installation
+- On Windows, open **Share audio** to send the same music mix to multiple available outputs. Adjust each output's delay to compensate for Bluetooth latency.
+- On Android, tap the headphones icon on Home to open the system output controls. Simultaneous playback depends on phone and headset support.
+- Create playlists from multiple files, open local MP3s and videos, and save authorized direct HTTPS media links for offline playback. Online playlist entries still require a connection.
 
-Choose either the EXE setup wizard or MSI package. The Windows installers are not code-signed; Windows may display its standard publisher warning before installation.
+Physical multi-headset playback and in-place installation on users' devices remain unverified.
 
 ## What ISAIHUB includes
 
