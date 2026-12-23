@@ -2,7 +2,7 @@
 
 <img src="assets/isaihub-overview-4k.svg" alt="ISAIHUB 4K product artwork: music playback and Song Studio" width="100%" />
 
-# ISAIHUB 2.0.0
+# ISAIHUB 2.0.1
 
 ### Music, shaped around the way you listen
 
@@ -10,9 +10,9 @@
 
 Created and published by **ANBU SELVAN**.
 
-**Public test build** · Android installs separately from 1.9.3 · Windows installers are unsigned
+**Version 2.0.1** · Signed Android release · Self-signed Windows installers
 
-[Android development APK](https://github.com/ANBU-SELVAN-1907/ISAIHUB-Downloads/releases/download/v2.0.0/ISAIHUB-Dev-2.0.0.apk) · [Windows EXE](https://github.com/ANBU-SELVAN-1907/ISAIHUB-Downloads/releases/download/v2.0.0/ISAIHUB.Setup.2.0.0.exe) · [Windows MSI](https://github.com/ANBU-SELVAN-1907/ISAIHUB-Downloads/releases/download/v2.0.0/ISAIHUB.2.0.0.msi) · [Release notes](https://github.com/ANBU-SELVAN-1907/ISAIHUB-Downloads/releases/latest)
+[Android APK](https://github.com/ANBU-SELVAN-1907/ISAIHUB-Downloads/releases/download/v2.0.1/ISAIHUB-2.0.1.apk) · [Windows EXE](https://github.com/ANBU-SELVAN-1907/ISAIHUB-Downloads/releases/download/v2.0.1/ISAIHUB.Setup.2.0.1.exe) · [Windows MSI](https://github.com/ANBU-SELVAN-1907/ISAIHUB-Downloads/releases/download/v2.0.1/ISAIHUB.2.0.1.msi) · [Release notes](https://github.com/ANBU-SELVAN-1907/ISAIHUB-Downloads/releases/latest)
 
 </div>
 
@@ -36,19 +36,19 @@ The artwork below is vector-based and rendered at **3840 × 2160 (4K)**. It is p
 
 [Download the 4K overview artwork](assets/isaihub-overview-4k.svg) · [Download the 4K Song Studio artwork](assets/isaihub-song-studio-4k.svg)
 
-## Download ISAIHUB 2.0.0
+## Download ISAIHUB 2.0.1
 
-**Android users can keep version 1.9.3 installed.** This debug-signed development APK installs separately as `com.isaihub.dev` and starts with its own library. Use it for testing and avoid sensitive accounts or data. It cannot update the 1.9.3 app in place.
+**Android** — Install over the public ISAIHUB Dev 2.0.0 build to keep its data. Android 9 and later use the new release key through signing key rotation. Android 8 uses the 2.0.0 key. The app keeps the Android identifier `com.isaihub.dev` for continuity. Version 1.9.3 stays separate. If you still have it, export settings and listening history before removing it. Use **Settings → Import data** to load a saved backup.
 
-**Windows users should choose one installer.** Both packages are unsigned and Windows may show a publisher warning. Back up your settings and use the same installer type as before.
+**Windows** — Choose one installer and keep the same type when updating. Back up important files first. The app and installers carry timestamped, self-signed ISAIHUB Project signatures. Windows may show an unknown publisher or SmartScreen warning. Keep security protections enabled. The release notes include the certificate fingerprints.
 
 | Platform | Direct download |
 | --- | --- |
-| Android 8 or later | [Universal APK · development build](https://github.com/ANBU-SELVAN-1907/ISAIHUB-Downloads/releases/download/v2.0.0/ISAIHUB-Dev-2.0.0.apk) |
-| Windows x64 | [EXE setup](https://github.com/ANBU-SELVAN-1907/ISAIHUB-Downloads/releases/download/v2.0.0/ISAIHUB.Setup.2.0.0.exe) |
-| Windows x64 | [MSI installer](https://github.com/ANBU-SELVAN-1907/ISAIHUB-Downloads/releases/download/v2.0.0/ISAIHUB.2.0.0.msi) |
+| Android 8 or later | [Universal APK](https://github.com/ANBU-SELVAN-1907/ISAIHUB-Downloads/releases/download/v2.0.1/ISAIHUB-2.0.1.apk) |
+| Windows x64 | [EXE setup](https://github.com/ANBU-SELVAN-1907/ISAIHUB-Downloads/releases/download/v2.0.1/ISAIHUB.Setup.2.0.1.exe) |
+| Windows x64 | [MSI installer](https://github.com/ANBU-SELVAN-1907/ISAIHUB-Downloads/releases/download/v2.0.1/ISAIHUB.2.0.1.msi) |
 
-[SHA-256 checksums](https://github.com/ANBU-SELVAN-1907/ISAIHUB-Downloads/releases/download/v2.0.0/SHA256SUMS.txt)
+[SHA-256 checksums](https://github.com/ANBU-SELVAN-1907/ISAIHUB-Downloads/releases/download/v2.0.1/SHA256SUMS.txt)
 
 ### What's new
 
