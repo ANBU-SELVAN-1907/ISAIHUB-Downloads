@@ -2,7 +2,7 @@
 
 <img src="assets/isaihub-overview-4k.svg" alt="ISAIHUB 4K product artwork: music playback and Song Studio" width="100%" />
 
-# ISAIHUB 2.0.1
+# ISAIHUB 2.0.2
 
 ### Music, shaped around the way you listen
 
@@ -10,9 +10,9 @@
 
 Created and published by **ANBU SELVAN**.
 
-**Version 2.0.1** · Signed Android release · Self-signed Windows installers
+**Version 2.0.2** · Signed Android release · Self-signed Windows installers
 
-[Android APK](https://github.com/ANBU-SELVAN-1907/ISAIHUB-Downloads/releases/download/v2.0.1/ISAIHUB-2.0.1.apk) · [Windows EXE](https://github.com/ANBU-SELVAN-1907/ISAIHUB-Downloads/releases/download/v2.0.1/ISAIHUB.Setup.2.0.1.exe) · [Windows MSI](https://github.com/ANBU-SELVAN-1907/ISAIHUB-Downloads/releases/download/v2.0.1/ISAIHUB.2.0.1.msi) · [Release notes](https://github.com/ANBU-SELVAN-1907/ISAIHUB-Downloads/releases/latest)
+[Android APK](https://github.com/ANBU-SELVAN-1907/ISAIHUB-Downloads/releases/download/v2.0.2/ISAIHUB-2.0.2.apk) · [Windows EXE](https://github.com/ANBU-SELVAN-1907/ISAIHUB-Downloads/releases/download/v2.0.2/ISAIHUB.Setup.2.0.2.exe) · [Windows MSI](https://github.com/ANBU-SELVAN-1907/ISAIHUB-Downloads/releases/download/v2.0.2/ISAIHUB.2.0.2.msi) · [Release notes](https://github.com/ANBU-SELVAN-1907/ISAIHUB-Downloads/releases/latest)
 
 </div>
 
@@ -36,29 +36,34 @@ The artwork below is vector-based and rendered at **3840 × 2160 (4K)**. It is p
 
 [Download the 4K overview artwork](assets/isaihub-overview-4k.svg) · [Download the 4K Song Studio artwork](assets/isaihub-song-studio-4k.svg)
 
-## Download ISAIHUB 2.0.1
+## Download ISAIHUB 2.0.2
 
-**Android** — Install over the public ISAIHUB Dev 2.0.0 build to keep its data. Android 9 and later use the new release key through signing key rotation. Android 8 uses the 2.0.0 key. The app keeps the Android identifier `com.isaihub.dev` for continuity. Version 1.9.3 stays separate. If you still have it, export settings and listening history before removing it. Use **Settings → Import data** to load a saved backup.
+**Android** — Install over 2.0.1 or the public ISAIHUB Dev 2.0.0 build to keep its data. Android 9 and later use the new release key through signing key rotation. Android 8 uses the 2.0.0 key. The app keeps the Android identifier `com.isaihub.dev` for continuity. Version 1.9.3 stays separate. If you still have it, export settings and listening history before removing it. Use **Settings → Import data** to load a saved backup.
 
-**Upgrading Windows from 1.9.3?** Keep your existing installation and back up the ISAIHUB profile before changing versions. Windows 2.0.1 can open with default appearance settings and hide older Song Studio presets. If those settings matter, wait for the next Windows release. If you already upgraded, keep your existing profile for recovery.
+**Upgrading Windows from 1.9.3?** Keep your existing installation and back up your profile. Version 2.0.2 looks for older themes, glass and motion settings and Song Studio presets on first launch. It keeps newer preferences. Recovery depends on the old data still being present.
 
 **Windows** — Choose one installer and keep the same type when updating. Back up important files first. The app and installers carry timestamped, self-signed ISAIHUB Project signatures. Windows may show an unknown publisher or SmartScreen warning. Keep security protections enabled. The release notes include the certificate fingerprints.
 
 | Platform | Direct download |
 | --- | --- |
-| Android 8 or later | [Universal APK](https://github.com/ANBU-SELVAN-1907/ISAIHUB-Downloads/releases/download/v2.0.1/ISAIHUB-2.0.1.apk) |
-| Windows x64 | [EXE setup](https://github.com/ANBU-SELVAN-1907/ISAIHUB-Downloads/releases/download/v2.0.1/ISAIHUB.Setup.2.0.1.exe) |
-| Windows x64 | [MSI installer](https://github.com/ANBU-SELVAN-1907/ISAIHUB-Downloads/releases/download/v2.0.1/ISAIHUB.2.0.1.msi) |
+| Android 8 or later | [Universal APK](https://github.com/ANBU-SELVAN-1907/ISAIHUB-Downloads/releases/download/v2.0.2/ISAIHUB-2.0.2.apk) |
+| Windows x64 | [EXE setup](https://github.com/ANBU-SELVAN-1907/ISAIHUB-Downloads/releases/download/v2.0.2/ISAIHUB.Setup.2.0.2.exe) |
+| Windows x64 | [MSI installer](https://github.com/ANBU-SELVAN-1907/ISAIHUB-Downloads/releases/download/v2.0.2/ISAIHUB.2.0.2.msi) |
 
-[SHA-256 checksums](https://github.com/ANBU-SELVAN-1907/ISAIHUB-Downloads/releases/download/v2.0.1/SHA256SUMS.txt)
+[SHA-256 checksums](https://github.com/ANBU-SELVAN-1907/ISAIHUB-Downloads/releases/download/v2.0.2/SHA256SUMS.txt)
 
-### What's new
+### Changes in 2.0.2
+
+- Windows recovers supported local preferences from older profiles without overwriting newer settings.
+- Android keeps the 2.x package and signing keys for in-place updates.
+
+### Playback and offline features
 
 - On Windows, open **Share audio** to send the same music mix to multiple available outputs. Adjust each output's delay to compensate for Bluetooth latency.
 - On Android, tap the headphones icon on Home to open the system output controls. Simultaneous playback depends on phone and headset support.
 - Create playlists from multiple files, open local MP3s and videos, and save authorized direct HTTPS media links for offline playback. Online playlist entries still require a connection.
 
-Physical multi-headset playback and in-place installation on users' devices remain unverified.
+Both Windows installers passed clean installation and upgrades from 1.9.3 and 2.0.1 in disposable Windows environments. Physical multi-headset playback depends on hardware and system support.
 
 ## What ISAIHUB includes
 
